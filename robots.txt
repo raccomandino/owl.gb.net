@@ -1,5 +1,5 @@
 User-Agent: *
 Allow: /
 
-Host: https://dergano.online
-Sitemap: https://dergano.online/sitemap.xml
+Host: https://owl.gb.net
+Sitemap: https://owl.gb.net/sitemap.xml
